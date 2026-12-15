@@ -3,7 +3,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ORDERLY GLOBAL — Pre-Order &amp; Ready-to-Ship Apparel</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config" data-stitch-original-src="eb19defb1fce8688===./tailwind.config.js">/** @type {import('tailwindcss').Config} */
+  <script id="tailwind-config" data-stitch-original-src="eb19defb1fce8688===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
 globalThis.tailwind.config = {
   darkMode: 'class',
@@ -154,52 +154,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
   </style>
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased">
-  <div class="min-h-[884px] max-w-[390px] mx-auto bg-brand-charcoal text-on-brand-charcoal flex flex-col items-center justify-center p-gutter-xl gap-gutter-xl border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
-
-    <!-- Brand Logo & Title -->
+  <!-- VIEW 0: SPLASH SCREEN (shown on standalone browser load, auto-enters storefront) -->
+  <div id="splash-screen" hidden class="min-h-[884px] max-w-[390px] mx-auto bg-brand-charcoal text-on-brand-charcoal flex flex-col items-center justify-center p-gutter-xl gap-gutter-xl border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
     <div class="flex flex-col items-center gap-gutter-md text-center">
-      <img src="https://lh3.googleusercontent.com/aida/ALJJyrDg3nMH6h2nBCyr90OAGncSNFvfpL0JRlkMfaVGHzae18lo2K1e08sopEXW_yIAX962INjkGtXmkRDYmUh8U9iQIsZ8jFXvWACke4DCLCn-bQYACzSc-2ty6pdZ3VP6QMYdGE5f3qjv5KDgHu_3HvUf5n16wE9M6kXis0qm1pvTX_UE1aCSREl-0DLieuQQHt4_9mneJWa5g8tBMKIwdmjMf7Y37vjyXDUwciofJwIH_-Rv0Oywst1VNw" alt="ORDERLY GLOBAL" class="h-28 w-auto object-contain" style="filter: brightness(0.78) contrast(1.65); mix-blend-mode: lighten;" data-stitch-original-src="74cd2abcfd4962d4===./uploads/2b930247-b60d-4916-aeed-510f35340435-c7b7b7.png">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDedKgyKqpndHQkkPeM5Pdg6ZcZgfWgGrdU8RXnG8FLG_NNMzwi5PSC8C5GAMqkCIDsXSyZGtENWLnGPUGxcqny8xlN1XdZhuFbJfs8tq63rFfzetDAk6NYRXWur_ZuW6ypoa-j2H3Iv1b-lk9eS3fWQJ4pWrs6JPjZe-dTyCzOpJnoFO6FzMD6cHOt-ON6Y0LqkOd_KIm0W_m-W6kPfzi-o8CNR8MVW74TYgSBFJdbYE-IMBSpAmj7Q" alt="ORDERLY GLOBAL" class="h-28 w-auto object-contain" style="filter: brightness(0.78) contrast(1.65); mix-blend-mode: lighten;" data-stitch-original-src="5fca9db0c638ad82===../../uploads/2b930247-b60d-4916-aeed-510f35340435-c7b7b7.png">
       <div class="flex flex-col gap-gutter-xs">
-        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-brand-charcoal tracking-wide">ORDERLY GLOBAL</h1>
-        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-brand-charcoal opacity-80">พรีออเดอร์เครื่องแต่งกาย &amp; สินค้าพร้อมส่ง</p>
+        <h1 class="font-headline text-headline-md text-on-brand-charcoal tracking-wide">ORDERLY GLOBAL</h1>
+        <p class="font-body text-body-sm text-on-brand-charcoal opacity-80">พรีออเดอร์เครื่องแต่งกาย &amp; สินค้าพร้อมส่ง</p>
       </div>
     </div>
-
-    <!-- Loading Indicator -->
     <div class="w-full max-w-[220px] flex flex-col items-center gap-gutter-sm" role="status" aria-live="polite">
       <div class="w-full h-1.5 rounded-full bg-light-surface-container-lowest/20 overflow-hidden">
         <div class="w-2/3 h-full rounded-full bg-light-primary-container animate-pulse"></div>
       </div>
-      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-brand-charcoal opacity-90">กำลังโหลดเข้าสู่ร้านค้า...</span>
+      <span class="font-body text-body-sm text-on-brand-charcoal opacity-90">กำลังโหลดเข้าสู่ร้านค้า...</span>
     </div>
-
-    <!-- Direct Storefront Link -->
-    <a href="./screens/storefront/OrderlyGlobalStorefront.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
-      <span data-design-text-token="label-md" class="font-label text-label-md">เข้าสู่หน้าร้านค้า</span>
+    <button type="button" onclick="enterStore()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+      <span class="font-label text-label-md">เข้าสู่หน้าร้านค้า</span>
       <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
-    </a>
-
+    </button>
   </div>
 
-  <script>
-    try {
-      if (window.self === window.top) {
-        setTimeout(function () {
-          window.location.href = './screens/storefront/OrderlyGlobalStorefront.html';
-        }, 1200);
-      }
-    } catch (e) {}
-  </script>
+  <div id="app-shell" class="min-h-[884px] max-w-[390px] mx-auto bg-light-surface flex flex-col border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
 
-
-</body></html>
-
-<!DOCTYPE html><html lang="th"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ORDERLY GLOBAL — หน้าร้านค้า</title>
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config" data-stitch-original-src="eb19defb1fce8688===../../t
+    <!-- Shared Top Brand Header -->
+    <header id="app-header" class="sticky top-0 z-30 bg-brand-charcoal text-on-brand-charcoal px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <button type="button" id="menu-toggle-btn" aria-expanded="false" aria-controls="menu-drawer" aria-label="เมนูและตัวกรอง" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 text-on-brand-charcoal hover:bg-light-surface-container-lowest/20 transition-colors duration-state
