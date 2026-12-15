@@ -1,0 +1,1557 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ORDERLY INTERNATIONAL — Pre-Order &amp; Ready-to-Ship Apparel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-charcoal': '#4A4D50',
+        'on-brand-charcoal': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#781F00',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9A3412',
+        'light-on-primary-container': '#FFBDA9',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E0F2FE',
+        'light-on-secondary-container': '#00476E',
+        'light-tertiary': '#004172',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D2E4FF',
+        'light-on-tertiary-container': '#001C37',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF9F5',
+        'light-on-background': '#241916',
+        'light-surface': '#FBF9F5',
+        'light-surface-dim': '#EBE4DE',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2EC',
+        'light-surface-container': '#EFEAE2',
+        'light-surface-container-high': '#E8E1D8',
+        'light-surface-container-highest': '#DFD7CC',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#EFEAE2',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8B716A',
+        'light-outline-variant': '#DDD3C9',
+        'light-inverse-surface': '#3A2D2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB59F',
+        'dark-primary': '#FFB59F',
+        'dark-on-primary': '#5F1600',
+        'dark-primary-container': '#9A3412',
+        'dark-on-primary-container': '#FFBDA9',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#3198DC',
+        'dark-on-secondary-container': '#001221',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-tertiary-container': '#005999',
+        'dark-on-tertiary-container': '#ABCFFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F4DED8',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#443632',
+        'dark-surface-container-lowest': '#160C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#342724',
+        'dark-surface-container-highest': '#3F322E',
+        'dark-on-surface': '#F4DED8',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B7',
+        'dark-outline': '#A68B83',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F4DED8',
+        'dark-inverse-on-surface': '#3A2D2A',
+        'dark-inverse-primary': '#A53C19',
+      },
+      borderRadius: {
+        'xs': '4px',
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'headline': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'title': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'body': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'label': ['"IBM Plex Sans Thai"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'mono-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <!-- VIEW 0: SPLASH SCREEN (shown on standalone browser load, auto-enters storefront) -->
+  <div id="splash-screen" hidden class="min-h-[884px] max-w-[390px] mx-auto bg-brand-charcoal text-on-brand-charcoal flex flex-col items-center justify-center p-gutter-xl gap-gutter-xl border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <div class="flex flex-col items-center gap-gutter-md text-center">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDedKgyKqpndHQkkPeM5Pdg6ZcZgfWgGrdU8RXnG8FLG_NNMzwi5PSC8C5GAMqkCIDsXSyZGtENWLnGPUGxcqny8xlN1XdZhuFbJfs8tq63rFfzetDAk6NYRXWur_ZuW6ypoa-j2H3Iv1b-lk9eS3fWQJ4pWrs6JPjZe-dTyCzOpJnoFO6FzMD6cHOt-ON6Y0LqkOd_KIm0W_m-W6kPfzi-o8CNR8MVW74TYgSBFJdbYE-IMBSpAmj7Q" alt="ORDERLY INTERNATIONAL" class="h-28 w-auto object-contain" style="filter: brightness(0.78) contrast(1.65); mix-blend-mode: lighten;">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-md text-on-brand-charcoal tracking-wide">ORDERLY INTERNATIONAL</h1>
+        <p class="font-body text-body-sm text-on-brand-charcoal opacity-80">พรีออเดอร์เครื่องแต่งกาย &amp; สินค้าพร้อมส่ง</p>
+      </div>
+    </div>
+    <div class="w-full max-w-[220px] flex flex-col items-center gap-gutter-sm" role="status" aria-live="polite">
+      <div class="w-full h-1.5 rounded-full bg-light-surface-container-lowest/20 overflow-hidden">
+        <div class="w-2/3 h-full rounded-full bg-light-primary-container animate-pulse"></div>
+      </div>
+      <span class="font-body text-body-sm text-on-brand-charcoal opacity-90">กำลังโหลดเข้าสู่ร้านค้า...</span>
+    </div>
+    <button type="button" onclick="enterStore()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+      <span class="font-label text-label-md">เข้าสู่หน้าร้านค้า</span>
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+    </button>
+  </div>
+
+  <div id="app-shell" class="min-h-[884px] max-w-[390px] mx-auto bg-light-surface flex flex-col border-x border-light-outline-variant" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Shared Top Brand Header -->
+    <header id="app-header" class="sticky top-0 z-30 bg-brand-charcoal text-on-brand-charcoal px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm min-w-0">
+        <button type="button" id="menu-toggle-btn" aria-expanded="false" aria-controls="menu-drawer" aria-label="เมนูและตัวกรอง" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 text-on-brand-charcoal hover:bg-light-surface-container-lowest/20 transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <button type="button" id="back-btn" hidden onclick="goTo(&#39;storefront&#39;)" aria-label="กลับหน้าร้าน" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 text-on-brand-charcoal hover:bg-light-surface-container-lowest/20 transition-colors duration-state-change shrink-0">
+          <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+        </button>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDedKgyKqpndHQkkPeM5Pdg6ZcZgfWgGrdU8RXnG8FLG_NNMzwi5PSC8C5GAMqkCIDsXSyZGtENWLnGPUGxcqny8xlN1XdZhuFbJfs8tq63rFfzetDAk6NYRXWur_ZuW6ypoa-j2H3Iv1b-lk9eS3fWQJ4pWrs6JPjZe-dTyCzOpJnoFO6FzMD6cHOt-ON6Y0LqkOd_KIm0W_m-W6kPfzi-o8CNR8MVW74TYgSBFJdbYE-IMBSpAmj7Q" alt="ORDERLY INTERNATIONAL" class="h-8 w-auto object-contain rounded-xs" style="filter: brightness(0.78) contrast(1.65); mix-blend-mode: lighten;">
+        <div class="flex flex-col min-w-0">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-brand-charcoal tracking-tight truncate">ORDERLY INTERNATIONAL</span>
+          <span id="header-subtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-on-brand-charcoal opacity-80">พรีออเดอร์ &amp; พร้อมส่ง</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" id="wishlist-filter-btn" aria-label="รายการโปรด" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 text-on-brand-charcoal hover:bg-light-surface-container-lowest/20 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">favorite</span>
+          <span id="wishlist-count-badge" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-md tabular-nums">1</span>
+        </button>
+        <button type="button" onclick="goTo(&#39;checkout&#39;)" aria-label="ตะกร้าสินค้า" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-lowest/10 text-on-brand-charcoal hover:bg-light-surface-container-lowest/20 transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[20px]">shopping_bag</span>
+          <span id="cart-count-badge" class="absolute -top-0.5 -right-0.5 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary text-light-on-primary text-label-md tabular-nums">2</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Collapsible 3-Bar Menu Drawer -->
+    <aside id="menu-drawer" hidden aria-label="เมนูค้นหาและกรองสินค้า" class="bg-light-surface-container-lowest border-b border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ค้นหาและตัวกรองสินค้า</span>
+        <button type="button" id="menu-close-btn" aria-label="ปิดเมนู" class="inline-flex items-center justify-center w-8 h-8 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+      <div class="relative flex items-center">
+        <span aria-hidden="true" class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute left-3 pointer-events-none">search</span>
+        <input id="search-input" type="search" placeholder="ค้นหาเสื้อโค้ท, แบรนด์, SKU..." class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant pl-10 pr-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+      </div>
+      <div role="tablist" aria-label="สถานะสินค้า" class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+        <button role="tab" type="button" data-status-filter="all" aria-selected="true" class="status-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary text-label-md">ทั้งหมด (4)</button>
+        <button role="tab" type="button" data-status-filter="ready" aria-selected="false" class="status-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-md">พร้อมส่ง</button>
+        <button role="tab" type="button" data-status-filter="preorder" aria-selected="false" class="status-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-md">เปิดพรี</button>
+        <button role="tab" type="button" data-status-filter="arrived" aria-selected="false" class="status-tab shrink-0 px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface text-label-md">ของถึงไทยแล้ว</button>
+      </div>
+      <div class="grid grid-cols-3 gap-gutter-sm">
+        <select id="category-filter" aria-label="หมวดหมู่" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs text-body-sm text-light-on-surface">
+          <option value="all">หมวดหมู่</option>
+          <option value="outerwear">เสื้อคลุม</option>
+          <option value="tops">เสื้อเชิ้ต/ไหมพรม</option>
+          <option value="bottoms">กางเกง</option>
+        </select>
+        <select id="brand-filter" aria-label="แบรนด์" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs text-body-sm text-light-on-surface">
+          <option value="all">แบรนด์</option>
+          <option value="Mardi">Mardi</option>
+          <option value="Matin Kim">Matin Kim</option>
+          <option value="Musinsa Std">Musinsa Std</option>
+        </select>
+        <select id="price-filter" aria-label="ราคา" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-sm py-gutter-xs text-body-sm text-light-on-surface">
+          <option value="all">ราคา</option>
+          <option value="under2000">ต่ำกว่า ฿2,000</option>
+          <option value="2000plus">฿2,000+</option>
+        </select>
+      </div>
+      <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-[18px] text-light-secondary">flight_takeoff</span>
+        <span class="font-label text-label-md text-light-secondary">รอบ KR-12B เปิดรับถึง 18 ธ.ค. • รอ 7–14 วัน</span>
+      </div>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <button type="button" onclick="goTo(&#39;profile&#39;)" class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs hover:border-light-primary text-left">
+          <span class="material-symbols-outlined text-[18px] text-light-primary">person</span>
+          <span class="font-label text-label-md text-light-on-surface">ข้อมูลและที่อยู่</span>
+        </button>
+        <button type="button" onclick="goTo(&#39;auth&#39;)" class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-sm flex items-center gap-gutter-xs hover:border-light-primary text-left">
+          <span class="material-symbols-outlined text-[18px] text-light-primary">account_circle</span>
+          <span id="drawer-auth-label" class="font-label text-label-md text-light-on-surface truncate">เข้าสู่ระบบ Google</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT CONTAINER -->
+    <main class="flex-1 flex flex-col p-gutter-lg pb-24">
+
+      <!-- VIEW 1: STOREFRONT -->
+      <section data-page="storefront" class="flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch" id="product-grid">
+          <!-- Product 1 -->
+          <article data-status="preorder" data-category="outerwear" data-brand="Matin Kim" data-price="3890" data-name="Wool-Blend Trench Coat" class="product-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <button type="button" onclick="goTo(&#39;product-detail&#39;)" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="Wool-Blend Trench Coat" class="w-full h-full object-cover">
+              </button>
+              <span class="absolute top-2 left-2 inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-light-secondary-container text-light-on-secondary-container text-label-md font-label">เปิดพรี</span>
+              <button type="button" onclick="toggleWishlist(this)" aria-pressed="false" aria-label="เพิ่มในรายการโปรด" class="wishlist-btn absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Matin Kim</span>
+                <button type="button" onclick="goTo(&#39;product-detail&#39;)" class="text-left hover:text-light-primary">
+                  <h3 class="font-title text-title-md text-light-on-surface leading-snug">Wool-Blend Trench Coat</h3>
+                </button>
+                <p class="font-body text-body-sm text-light-secondary">ส่งประมาณ 26–30 ธ.ค.</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿3,890</span>
+                <button type="button" onclick="addToCart(&#39;Wool-Blend Trench Coat&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">เพิ่มลงตะกร้า</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article data-status="ready" data-category="tops" data-brand="Mardi" data-price="1850" data-name="Cropped Knit Cardigan" class="product-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <button type="button" onclick="goTo(&#39;product-detail&#39;)" class="block w-full h-full">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlDaw1is_mq9FvxEQcPt_ECl6nBl6Jz3SZV7Foo_JRAdeX8xVTktuFgDkn88rcVLdkdpLud9ppFVttG1Z45qXEIFmdootbFzZmcNRTDmcpjhXes7PoTD16bNCVtOvY6VbCyr_fr5Qp6gHc00ZC4a0o_5f8HREfPxPPCL47LpEtNKkJubxMseKH5R9u9zHj-GG3YPvCor-wqb12St6BbLGJxgeEx4x7ORAbSyc53hr1sD9fAMQvP1RnE198QUP" alt="Cropped Knit Cardigan" class="w-full h-full object-cover">
+              </button>
+              <span class="absolute top-2 left-2 inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-success-container text-on-success-container text-label-md font-label">พร้อมส่ง</span>
+              <button type="button" onclick="toggleWishlist(this)" aria-pressed="true" aria-label="นำออกจากรายการโปรด" class="wishlist-btn absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-primary">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Mardi</span>
+                <button type="button" onclick="goTo(&#39;product-detail&#39;)" class="text-left hover:text-light-primary">
+                  <h3 class="font-title text-title-md text-light-on-surface leading-snug">Cropped Knit Cardigan</h3>
+                </button>
+                <p class="font-body text-body-sm text-success">ส่งทันที 16–18 ธ.ค.</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿1,850</span>
+                <button type="button" onclick="addToCart(&#39;Cropped Knit Cardigan&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">เพิ่มลงตะกร้า</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article data-status="arrived" data-category="tops" data-brand="Musinsa Std" data-price="1490" data-name="Oversized Linen Shirt" class="product-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmGCKz_qPpJevbReS17LoR7M1WKxnXi88NsLxNQCfS-BKxgPgKpZ9WdGYVnIim8tEfHg1KpgVHfA2JFZpaaHXZ06g3-11QB2Jpra4_pIekFunemulJmIJCKb8kAeiLmPzP0ub3u-2ozPe_EPbFlyyOiePCnIX1IgCiGH1d7BFQc2_ejdhgNiOf53uNxIIOOdHUNGFgLmgIzThX5fuYqFnXT1ohg_STbFvmqi-3HQ91NIlErMg9DOT1fflzaw" alt="Oversized Linen Shirt" class="w-full h-full object-cover">
+              <span class="absolute top-2 left-2 inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-warning-container text-on-warning-container text-label-md font-label">ของถึงไทยแล้ว</span>
+              <button type="button" onclick="toggleWishlist(this)" aria-pressed="false" aria-label="เพิ่มในรายการโปรด" class="wishlist-btn absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Musinsa Std</span>
+                <h3 class="font-title text-title-md text-light-on-surface leading-snug">Oversized Linen Shirt</h3>
+                <p class="font-body text-body-sm text-warning">ส่งภายใน 18–20 ธ.ค.</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿1,490</span>
+                <button type="button" onclick="addToCart(&#39;Oversized Linen Shirt&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">เพิ่มลงตะกร้า</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article data-status="preorder" data-category="bottoms" data-brand="Musinsa Std" data-price="2190" data-name="Pleated Wide Trousers" class="product-card h-full rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+            <div class="relative aspect-[3/4] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlVobBIumkCNB2E8WL4gnQYd1pMqtSysP4UnQfXWCFaSIych7GJZU9hSQkekfZUmYhtvoiXLdO0G_L98-kOauw3QOqZqcWiPZ6J78L6SztOQTgWrzA-XZHQS8pShOi30KHkLRdLs2U0Zgz72atNdAlwrd3gxS946K0LOgW2f2WFV-BPz_YRLlO9EsiMmTvTukV1h9FmMhmuw6mL9ULlWh1XgQQDoN59lXWtQIgyPsQ27zl170FVikNkFlD4K0" alt="Pleated Wide Trousers" class="w-full h-full object-cover">
+              <span class="absolute top-2 left-2 inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-light-secondary-container text-light-on-secondary-container text-label-md font-label">เปิดพรี</span>
+              <button type="button" onclick="toggleWishlist(this)" aria-pressed="false" aria-label="เพิ่มในรายการโปรด" class="wishlist-btn absolute top-2 right-2 w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-[18px]">favorite</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex-1 flex flex-col justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-body-sm text-light-on-surface-variant">Musinsa Std</span>
+                <h3 class="font-title text-title-md text-light-on-surface leading-snug">Pleated Wide Trousers</h3>
+                <p class="font-body text-body-sm text-light-secondary">ส่งประมาณ 26–30 ธ.ค.</p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿2,190</span>
+                <button type="button" onclick="addToCart(&#39;Pleated Wide Trousers&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">เพิ่มลงตะกร้า</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- VIEW 2: PRODUCT DETAIL + SIZE GUIDE -->
+      <section data-page="product-detail" hidden class="flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="relative aspect-[3/4] rounded bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+            <img id="main-product-img" src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="Wool-Blend Trench Coat" class="w-full h-full object-cover">
+            <span class="absolute top-3 left-3 inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-light-secondary-container text-light-on-secondary-container text-label-md font-label">เปิดพรี • รอบ KR-12B</span>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" onclick="setAngle(this, &#39;../../images/apparel_trench_coat.jpg&#39;)" class="angle-btn aspect-square rounded-sm border-2 border-light-primary overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="มุมด้านหน้า" class="w-full h-full object-cover">
+            </button>
+            <button type="button" onclick="setAngle(this, &#39;../../images/apparel_trench_coat.jpg&#39;)" class="angle-btn aspect-square rounded-sm border border-light-outline-variant overflow-hidden bg-light-surface-container-low opacity-85">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="ดีเทลเนื้อผ้า" class="w-full h-full object-cover scale-125">
+            </button>
+            <button type="button" onclick="setAngle(this, &#39;../../images/apparel_trench_coat.jpg&#39;)" class="angle-btn aspect-square rounded-sm border border-light-outline-variant overflow-hidden bg-light-surface-container-low opacity-85">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="มุมด้านข้าง" class="w-full h-full object-cover object-top">
+            </button>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface-variant">Matin Kim • SKU: MK-TRN-SND</span>
+            <span class="font-body text-body-sm text-light-secondary">จัดส่งประมาณ 26–30 ธ.ค.</span>
+          </div>
+          <h1 class="font-headline text-headline-md text-light-on-surface">Wool-Blend Trench Coat</h1>
+          <span class="font-headline text-headline-md text-light-primary tabular-nums">฿3,890</span>
+        </div>
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface">สี: <strong id="selected-color">Sand Beige</strong></span>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="pickColor(this, &#39;Sand Beige&#39;)" aria-label="Sand Beige" class="w-6 h-6 rounded-full bg-light-surface-container-highest ring-2 ring-light-primary ring-offset-2"></button>
+              <button type="button" onclick="pickColor(this, &#39;Charcoal&#39;)" aria-label="Charcoal" class="w-6 h-6 rounded-full bg-brand-charcoal border border-light-outline-variant"></button>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-md text-light-on-surface">ไซส์: <strong id="selected-size">S</strong></span>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" onclick="pickSize(this, &#39;S&#39;)" class="size-opt px-gutter-md py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">S</button>
+              <button type="button" onclick="pickSize(this, &#39;M&#39;)" class="size-opt px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-md">M</button>
+              <button type="button" onclick="pickSize(this, &#39;L&#39;)" class="size-opt px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-light-on-surface text-label-md">L</button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-title text-title-md text-light-on-surface">ตารางไซส์ (Size Guide)</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant">หน่วย: นิ้ว</span>
+          </div>
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant text-body-sm text-light-on-surface-variant">
+                <tr><th class="p-gutter-sm">ไซส์</th><th class="p-gutter-sm text-right">รอบอก</th><th class="p-gutter-sm text-right">ไหล่</th><th class="p-gutter-sm text-right">ความยาว</th></tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-sm tabular-nums">
+                <tr><td class="p-gutter-sm font-medium">S</td><td class="p-gutter-sm text-right">40&#34;</td><td class="p-gutter-sm text-right">17.5&#34;</td><td class="p-gutter-sm text-right">42.0&#34;</td></tr>
+                <tr><td class="p-gutter-sm font-medium">M</td><td class="p-gutter-sm text-right">42&#34;</td><td class="p-gutter-sm text-right">18.5&#34;</td><td class="p-gutter-sm text-right">43.5&#34;</td></tr>
+                <tr><td class="p-gutter-sm font-medium">L</td><td class="p-gutter-sm text-right">44&#34;</td><td class="p-gutter-sm text-right">19.5&#34;</td><td class="p-gutter-sm text-right">45.0&#34;</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 class="font-label text-label-lg text-light-on-surface">รายละเอียดเนื้อผ้าและการดูแล</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">ผ้า Wool 60% ผสม Polyester 40% ซับในเต็มตัว ทรง Oversized เล็กน้อย แนะนำซักแห้งเท่านั้น</p>
+        </div>
+        <button type="button" onclick="addToCart(&#39;Wool-Blend Trench Coat&#39;); goTo(&#39;checkout&#39;);" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+          <span>เพิ่มลงตะกร้า • ฿3,890</span>
+        </button>
+      </section>
+
+      <!-- VIEW 3: CHECKOUT & PROMPTPAY -->
+      <section data-page="checkout" hidden class="flex flex-col gap-gutter-lg">
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-start justify-between gap-gutter-md">
+          <div class="flex items-start gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-[20px] text-light-primary mt-0.5 shrink-0">location_on</span>
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <div class="flex items-center gap-gutter-sm flex-wrap">
+                <span class="font-label text-label-md text-light-on-surface">ที่อยู่จัดส่ง</span>
+                <span id="chk-phone" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">089-412-8890</span>
+              </div>
+              <p id="chk-address" class="font-body text-body-sm text-light-on-surface-variant text-pretty">99/124 หมู่บ้านกลางเมือง ซอยลาดพร้าว 71 แขวงลาดพร้าว เขตลาดพร้าว กรุงเทพมหานคร 10230</p>
+              <span id="chk-email-badge" class="font-body text-body-sm text-light-primary" hidden></span>
+            </div>
+          </div>
+          <button type="button" onclick="goTo(&#39;profile&#39;)" class="shrink-0 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-label-md text-light-on-surface">แก้ไข</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-success-container text-on-success-container text-label-md font-label">พร้อมส่ง</span>
+              <h2 class="font-title text-title-md text-light-on-surface">จัดส่งทันที (1 ชิ้น)</h2>
+            </div>
+            <span class="font-body text-body-sm text-success">ถึงมือ 16–18 ธ.ค.</span>
+          </div>
+          <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMlDaw1is_mq9FvxEQcPt_ECl6nBl6Jz3SZV7Foo_JRAdeX8xVTktuFgDkn88rcVLdkdpLud9ppFVttG1Z45qXEIFmdootbFzZmcNRTDmcpjhXes7PoTD16bNCVtOvY6VbCyr_fr5Qp6gHc00ZC4a0o_5f8HREfPxPPCL47LpEtNKkJubxMseKH5R9u9zHj-GG3YPvCor-wqb12St6BbLGJxgeEx4x7ORAbSyc53hr1sD9fAMQvP1RnE198QUP" alt="Cropped Knit Cardigan" class="w-16 h-20 object-cover rounded-xs shrink-0">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant">Mardi • สี Espresso • ไซส์ F</span>
+              <h3 class="font-title text-title-md text-light-on-surface">Cropped Knit Cardigan</h3>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿1,850</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">จำนวน 1</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-light-secondary-container text-light-on-secondary-container text-label-md font-label">เปิดพรี</span>
+              <h2 class="font-title text-title-md text-light-on-surface">รอบ KR-12B (1 ชิ้น)</h2>
+            </div>
+            <span class="font-body text-body-sm text-light-secondary">ถึงมือ 26–30 ธ.ค.</span>
+          </div>
+          <article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYhXO2te3XOsErtJT_Y1S_I4xmXG4cvQ6OrPtlsA8ou-G_eeeRyAjfrihelcn0vQcdD_qnAiOF6wKkOxUsbymFPfXHO2vsGr4EXXO_z_1hlh6Dv_14mPcIcp_Nxh92Dptxg3Co2CC9_UN3bIZGunFVKumKPQ9JxstjM-G7Pucowcs3JQvuEME2b_X1tMVpzlzeJOeJILYgn7QJAXH25n1WU6wbmW0FQHAX5aD_98m9k3Y_UEL_ZLlyr2TtaQ" alt="Wool-Blend Trench Coat" class="w-16 h-20 object-cover rounded-xs shrink-0">
+            <div class="flex-1 min-w-0 flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant">Matin Kim • สี Sand • ไซส์ S</span>
+              <h3 class="font-title text-title-md text-light-on-surface">Wool-Blend Trench Coat</h3>
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span class="font-label text-label-lg text-light-primary tabular-nums">฿3,890</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums">จำนวน 1</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <h2 class="font-label text-label-lg text-light-on-surface">รูปแบบการจัดส่ง</h2>
+          <label class="ship-opt flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-light-surface-container-lowest border border-light-primary cursor-pointer">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="ship-mode" value="split" checked onchange="updateShip(&#39;split&#39;)" class="text-light-primary">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">ส่งของพร้อมส่งออกมาก่อน</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">ชิ้นพร้อมส่งถึง 16–18 ธ.ค. • พรีออเดอร์ตามมาทีหลัง</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-light-primary tabular-nums shrink-0">+฿45</span>
+          </label>
+          <label class="ship-opt flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="ship-mode" value="combined" onchange="updateShip(&#39;combined&#39;)" class="text-light-primary">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">รอส่งพร้อมรอบพรีออเดอร์ทีเดียว</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">ประหยัดค่าส่ง • จัดส่งพร้อมกัน 26–30 ธ.ค.</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0">ฟรี</span>
+          </label>
+          <label class="ship-opt flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer">
+            <div class="flex items-center gap-gutter-sm">
+              <input type="radio" name="ship-mode" value="pickup" onchange="updateShip(&#39;pickup&#39;)" class="text-light-primary">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface">นัดรับสินค้ากับแอดมิน</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">ระบุสถานที่ที่ลูกค้าสะดวกไปรับด้านล่าง</span>
+              </div>
+            </div>
+            <span class="font-label text-label-md text-success shrink-0">ฟรี</span>
+          </label>
+          <div id="pickup-location-wrap" hidden class="flex flex-col gap-gutter-xs pt-gutter-xs">
+            <label for="pickup-location-input" class="font-label text-label-md text-light-on-surface">สถานที่ที่ลูกค้าสะดวกไปรับ</label>
+            <input id="pickup-location-input" type="text" placeholder="เช่น BTS สยาม / เซ็นทรัลลาดพร้าว / วัน-เวลาที่สะดวก" oninput="saveCartState()" class="w-full rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md text-light-on-surface">
+          </div>
+        </div>
+
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-title text-title-md text-light-on-surface">ชำระเงินเต็มจำนวน</h2>
+            <span class="font-label text-label-md text-light-primary">100% Full Payment</span>
+          </div>
+          <div role="tablist" aria-label="ช่องทางชำระเงิน" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant">
+            <button role="tab" type="button" id="pay-tab-qr" aria-selected="true" onclick="switchPayTab(&#39;qr&#39;)" class="py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-label-md">พร้อมเพย์ QR</button>
+            <button role="tab" type="button" id="pay-tab-bank" aria-selected="false" onclick="switchPayTab(&#39;bank&#39;)" class="py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant text-label-md">โอนผ่านบัญชี</button>
+          </div>
+          <div id="pay-panel-qr" class="flex flex-col items-center gap-gutter-md py-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBw3i-wMeYkRUnMKvDC9oEIuOmqW-BAB47e7c1b6LOtcN4zUr4OAZpTRbApeGPijFRJLFxMEeLxnULbWc64LIZd2nzWRVAhNpud0Ib-8GFcAOcxHc15JonjOHXp7Fwr7ncLvmpCvS-roaZ3wGvSCLx6V20yAzftusttWl2UXvdcl8a5lys1zVpeWQcULSghF8Wwi1GsaGsHvwh-Wpq3ph9fXLqhTZWMybWwXEnGuAi31HS9QwKHTuVEvJsl9Q" alt="PromptPay QR" class="w-40 h-40 object-contain border border-light-outline-variant rounded p-gutter-sm">
+            <div class="text-center flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface">ORDERLY INTERNATIONAL (PromptPay)</span>
+              <span id="chk-total" class="font-mono text-mono-md text-light-primary tabular-nums">ยอดชำระสุทธิ ฿5,785.00</span>
+            </div>
+          </div>
+          <div id="pay-panel-bank" hidden class="flex flex-col gap-gutter-sm p-gutter-md rounded bg-light-surface-container-low border border-light-outline-variant">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface">ธนาคารกสิกรไทย (KBank)</span>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums">155-1-75759-1</span>
+            </div>
+            <span class="font-body text-body-sm text-light-on-surface-variant">ชื่อบัญชี: ORDERLY INTERNATIONAL</span>
+          </div>
+          <label for="slip-upload" class="flex flex-col items-center justify-center gap-gutter-xs p-gutter-lg rounded-sm border border-dashed border-light-outline bg-light-surface-container-low cursor-pointer hover:border-light-primary">
+            <span class="material-symbols-outlined text-[24px] text-light-primary">upload_file</span>
+            <span id="slip-label" class="font-label text-label-md text-light-on-surface">แนบสลิปการโอนเงิน (JPG, PNG)</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant">ยืนยันสลิปพร้อมรับเลขติดตามพัสดุสำรองทันที</span>
+            <input id="slip-upload" type="file" accept="image/*" class="sr-only" onchange="handleSlipSelect(this)">
+          </label>
+          <button type="button" onclick="submitOrder()" class="w-full py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg hover:bg-light-primary-container">ยืนยันคำสั่งซื้อและส่งสลิป</button>
+        </div>
+
+        <div class="rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant">verified_user</span>
+            <h3 class="font-label text-label-lg text-light-on-surface">เงื่อนไขการสั่งซื้อพรีออเดอร์</h3>
+          </div>
+          <ul class="flex flex-col gap-gutter-xs text-body-sm text-light-on-surface-variant list-disc pl-gutter-lg">
+            <li>รอสินค้า 7–14 วันโดยประมาณ (ชำระเงินเต็มจำนวน)</li>
+            <li>ไม่สามารถคืนเงินและเปลี่ยนแปลงหลังอัปเดตสถานะได้</li>
+            <li>ระบบจะออกตัวเลขติดตามพัสดุสำรองให้ทันทีหลังสั่งซื้อ เพื่อใช้ตรวจสอบกับแอดมินทาง LINE OA</li>
+          </ul>
+        </div>
+
+        <!-- ศูนย์บริการลูกค้า (Checkout) -->
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-light-primary">support_agent</span>
+            <h3 class="font-title text-title-md text-light-on-surface">ศูนย์บริการลูกค้า</h3>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <a href="https://line.me/R/ti/p/@915aifoz" target="_blank" rel="noopener noreferrer" class="rounded-sm bg-success-container border border-light-outline-variant p-gutter-sm flex items-center justify-between gap-gutter-xs hover:opacity-95">
+              <div class="flex items-center gap-gutter-xs min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-on-success-container shrink-0">chat</span>
+                <span class="font-label text-label-md text-on-success-container truncate">LINE OA</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-on-success-container shrink-0">open_in_new</span>
+            </a>
+            <a href="https://www.instagram.com/orderly.international?lqvp=MW05eTZ4MG5ucHd6Ng%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="rounded-sm bg-light-secondary-container border border-light-outline-variant p-gutter-sm flex items-center justify-between gap-gutter-xs hover:opacity-95">
+              <div class="flex items-center gap-gutter-xs min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-light-on-secondary-container shrink-0">photo_camera</span>
+                <span class="font-label text-label-md text-light-on-secondary-container truncate">Instagram</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-light-on-secondary-container shrink-0">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: TRACKING (10 STEPS) -->
+      <section data-page="tracking" hidden class="flex flex-col gap-gutter-lg">
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span id="trk-order-id" class="font-mono text-mono-md text-light-on-surface-variant">#OI-2612-084</span>
+              <h2 id="trk-order-title" class="font-title text-title-md text-light-on-surface">รอบพรีออเดอร์ KR-12B</h2>
+              <span id="trk-ship-summary" class="font-body text-body-sm text-light-on-surface-variant"></span>
+            </div>
+            <span id="trk-status-badge" class="px-gutter-sm py-gutter-xs rounded-xs bg-warning-container text-on-warning-container text-label-md shrink-0">สินค้าถึงไทย</span>
+          </div>
+
+          <!-- Backup Tracking Number Box -->
+          <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="min-w-0">
+              <div class="text-body-sm text-light-on-surface-variant">ตัวเลขติดตามพัสดุสำรอง (เก็บไว้แจ้งแอดมิน)</div>
+              <div id="trk-backup-code" class="font-mono text-mono-md text-light-primary tabular-nums font-semibold">OI-TRK-2612-0841</div>
+            </div>
+            <button type="button" onclick="copyBackupTracking()" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-label-md">
+              <span class="material-symbols-outlined text-[16px]">content_copy</span>
+              <span>คัดลอก</span>
+            </button>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md pt-gutter-xs">
+            <div class="flex items-center justify-between">
+              <h3 class="font-label text-label-lg text-light-on-surface">ไทม์ไลน์สถานะสินค้า (10 ขั้นตอน)</h3>
+              <span id="trk-owner-mode-badge" hidden class="px-gutter-sm py-gutter-xs rounded-xs bg-light-primary text-light-on-primary text-label-md">โหมดเจ้าของร้าน: ติ๊กอัปเดตได้</span>
+            </div>
+            <ol id="trk-steps-list" class="flex flex-col gap-gutter-sm"></ol>
+          </div>
+
+          <!-- Delivery Proof Photo Section -->
+          <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-md text-light-on-surface">หลักฐานการจัดส่งสินค้า</span>
+              <span id="trk-proof-status" class="font-body text-body-sm text-light-on-surface-variant">ยังไม่มีรูปหลักฐาน</span>
+            </div>
+            <img id="trk-proof-preview" hidden alt="หลักฐานการจัดส่งสินค้า" class="w-full max-h-60 object-contain rounded-sm border border-light-outline-variant bg-light-surface-container-lowest">
+            <div id="trk-owner-proof-upload" hidden class="pt-gutter-xs">
+              <label for="proof-upload-input" class="w-full inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-md cursor-pointer hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-[18px]">add_a_photo</span>
+                <span>อัปโหลดรูปหลักฐานการส่ง (สำหรับเจ้าของเว็บ)</span>
+              </label>
+              <input id="proof-upload-input" type="file" accept="image/*" class="sr-only" onchange="handleProofUpload(this)">
+            </div>
+          </div>
+        </div>
+
+        <!-- ศูนย์บริการลูกค้า (Tracking) -->
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[20px] text-light-primary">support_agent</span>
+            <h3 class="font-title text-title-md text-light-on-surface">ศูนย์บริการลูกค้า</h3>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <a href="https://line.me/R/ti/p/@915aifoz" target="_blank" rel="noopener noreferrer" class="rounded-sm bg-success-container border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:opacity-95">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-[22px] text-on-success-container shrink-0">chat</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-lg text-on-success-container">LINE OA (@915aifoz)</span>
+                  <span class="font-body text-body-sm text-on-success-container opacity-90 truncate">ส่งเลขติดตามสำรองหรือสอบถามแอดมิน</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-on-success-container shrink-0">open_in_new</span>
+            </a>
+            <a href="https://www.instagram.com/orderly.international?lqvp=MW05eTZ4MG5ucHd6Ng%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="rounded-sm bg-light-secondary-container border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md hover:opacity-95">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <span class="material-symbols-outlined text-[22px] text-light-on-secondary-container shrink-0">photo_camera</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-lg text-light-on-secondary-container">Instagram (@orderly.international)</span>
+                  <span class="font-body text-body-sm text-light-on-secondary-container opacity-90 truncate">ติดตามอัปเดตสินค้าและติดต่อทาง IG</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[20px] text-light-on-secondary-container shrink-0">open_in_new</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h2 class="font-title text-title-md text-light-on-surface">ประวัติคำสั่งซื้อและเลขติดตามสำรอง</h2>
+          <div id="trk-orders-history" class="flex flex-col gap-gutter-sm"></div>
+        </div>
+      </section>
+
+      <!-- VIEW 5: CUSTOMER PROFILE -->
+      <section data-page="profile" hidden class="flex flex-col gap-gutter-lg">
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <div class="w-12 h-12 rounded-full bg-light-surface-container text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[26px]">person</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <h2 id="summary-email" class="font-title text-title-md text-light-on-surface truncate">ยังไม่ได้เข้าสู่ระบบ Google</h2>
+              <span id="summary-phone" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">089-412-8890</span>
+            </div>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-xs bg-success-container text-on-success-container text-label-md shrink-0">จดจำอัตโนมัติ</span>
+        </div>
+
+        <form onsubmit="saveAppProfile(event)" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-title text-title-md text-light-on-surface">แก้ไขข้อมูลติดต่อและที่อยู่จัดส่ง</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant">ไม่ต้องกรอกชื่อผู้รับ ระบบจะจดจำที่อยู่และตะกร้าตามบัญชี Google ของคุณ</p>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md">เบอร์โทรศัพท์</span>
+            <input id="p-phone" type="tel" required value="089-412-8890" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md font-mono tabular-nums">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md">ที่อยู่จัดส่ง</span>
+            <textarea id="p-address" rows="3" required class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">99/124 หมู่บ้านกลางเมือง ซอยลาดพร้าว 71 แขวงลาดพร้าว เขตลาดพร้าว กรุงเทพมหานคร</textarea>
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">รหัสไปรษณีย์</span>
+              <input id="p-zip" type="text" maxlength="5" required value="10230" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md font-mono tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">LINE ID (ติดต่อกลับ)</span>
+              <input id="p-line" type="text" value="@pimchanok.w" class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+            </label>
+          </div>
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg hover:bg-light-primary-container">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">save</span>
+            <span>บันทึกข้อมูลและที่อยู่</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- VIEW 6: AUTH (GOOGLE ONLY) -->
+      <section data-page="auth" hidden class="flex flex-col gap-gutter-lg">
+        <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="text-center flex flex-col gap-0.5">
+            <h2 class="font-title text-title-lg text-light-on-surface">ยินดีต้อนรับสู่ ORDERLY INTERNATIONAL</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">เข้าสู่ระบบด้วย Google เพื่อจดจำที่อยู่ หน้าตะกร้า และรูปแบบการจัดส่งของคุณอัตโนมัติ</p>
+          </div>
+          <div id="auth-signed-in-box" hidden class="rounded-sm bg-success-container/50 border border-light-outline-variant p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col min-w-0">
+              <span class="font-label text-label-md text-light-on-surface">เข้าสู่ระบบ Google อยู่</span>
+              <span id="auth-current-email" class="font-mono text-mono-md text-light-primary truncate"></span>
+            </div>
+            <button type="button" onclick="logoutGoogle()" class="shrink-0 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-label-md text-light-error">ออกจากระบบ</button>
+          </div>
+          <form onsubmit="loginWithGoogle(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">บัญชี Google (Gmail)</span>
+              <input id="auth-google-email" type="email" required placeholder="yourname@gmail.com" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+            </label>
+            <button type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg hover:bg-light-primary-container">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_circle</span>
+              <span>เข้าสู่ระบบด้วย Google</span>
+            </button>
+          </form>
+        </div>
+        <button type="button" onclick="goTo(&#39;storefront&#39;)" class="text-center text-label-md text-light-on-surface-variant hover:text-light-on-surface">กลับไปเลือกชมสินค้าหน้าร้าน</button>
+      </section>
+
+      <!-- VIEW 7: ADMIN DASHBOARD (Restricted to orderly.international@gmail.com) -->
+      <section data-page="admin" hidden class="flex flex-col gap-gutter-lg">
+        <!-- Access Gate when not signed in as orderly.international@gmail.com -->
+        <div id="admin-gate" class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col items-center text-center gap-gutter-sm">
+            <div class="w-12 h-12 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]">lock</span>
+            </div>
+            <h2 class="font-title text-title-md text-light-on-surface">จำกัดสิทธิ์เฉพาะผู้ดูแลระบบ</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty">ระบบหลังบ้านเข้าถึงได้เฉพาะบัญชี <strong class="text-light-on-surface">orderly.international@gmail.com</strong> เท่านั้น</p>
+            <p id="admin-gate-status" class="font-body text-body-sm text-light-error" hidden></p>
+          </div>
+          <form onsubmit="verifyAdminGate(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">อีเมลผู้ดูแลระบบ</span>
+              <input id="admin-gate-email" type="email" required placeholder="orderly.international@gmail.com" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md">รหัสผ่าน</span>
+              <input id="admin-gate-password" type="password" required placeholder="••••••••" class="w-full rounded-sm bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+            </label>
+            <button type="submit" class="w-full py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg hover:bg-light-primary-container">ยืนยันสิทธิ์เข้าหลังบ้าน</button>
+          </form>
+        </div>
+
+        <!-- Protected Admin Content -->
+        <div id="admin-content" hidden class="flex flex-col gap-gutter-lg">
+          <div class="rounded bg-light-surface-container-low border border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-xs min-w-0">
+              <span class="material-symbols-outlined text-[18px] text-success">verified_user</span>
+              <span class="font-body text-body-sm text-light-on-surface truncate">orderly.international@gmail.com</span>
+            </div>
+            <button type="button" onclick="logoutAdmin()" class="shrink-0 px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-label-md text-light-error">ออกจากระบบ</button>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+            <div class="text-body-sm text-light-on-surface-variant">รอตรวจสลิป (รอบ KR-12B)</div>
+            <div class="font-headline text-headline-md text-light-primary tabular-nums">14 ออเดอร์</div>
+          </div>
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md">
+            <div class="text-body-sm text-light-on-surface-variant">ยอดรวมรอบพรีปัจจุบัน</div>
+            <div class="font-headline text-headline-md tabular-nums">฿148,920</div>
+          </div>
+        </div>
+
+        <div role="tablist" aria-label="เมนูจัดการหลังบ้าน" class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low border border-light-outline-variant">
+          <button role="tab" type="button" id="adm-tab-orders" aria-selected="true" onclick="switchAdminTab(&#39;orders&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-label-md">คำสั่งซื้อ/สลิป</button>
+          <button role="tab" type="button" id="adm-tab-sku" aria-selected="false" onclick="switchAdminTab(&#39;sku&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant text-label-md">สรุป SKU/รอบพรี</button>
+          <button role="tab" type="button" id="adm-tab-policy" aria-selected="false" onclick="switchAdminTab(&#39;policy&#39;)" class="py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant text-label-md">ตั้งค่าเงื่อนไข</button>
+        </div>
+
+        <div id="adm-panel-orders" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <button type="button" onclick="showToast(&#39;ส่งออกไปยัง Google Sheets สำเร็จ&#39;)" class="inline-flex items-center justify-center gap-1 py-gutter-sm px-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-body-sm">
+              <span class="material-symbols-outlined text-[16px] text-success">table_view</span><span>Google Sheets</span>
+            </button>
+            <button type="button" onclick="showToast(&#39;ดาวน์โหลดไฟล์ Excel (.xlsx) แล้ว&#39;)" class="inline-flex items-center justify-center gap-1 py-gutter-sm px-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-body-sm">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary">download</span><span>Excel</span>
+            </button>
+            <button type="button" onclick="showToast(&#39;เตรียมพิมพ์ใบปะหน้าพัสดุแล้ว&#39;)" class="inline-flex items-center justify-center gap-1 py-gutter-sm px-gutter-xs rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-body-sm">
+              <span class="material-symbols-outlined text-[16px] text-light-primary">print</span><span>ใบปะหน้า</span>
+            </button>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-label text-label-md text-light-on-surface">รายการคำสั่งซื้อและเลขติดตามสำรอง</span>
+            <span id="adm-orders-count" class="font-mono text-mono-md text-light-primary tabular-nums">0 รายการ</span>
+          </div>
+          <div id="adm-orders-list" class="flex flex-col gap-gutter-sm"></div>
+        </div>
+
+        <div id="adm-panel-sku" hidden class="flex flex-col gap-gutter-md">
+          <div class="rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-light-surface-container-low border-b border-light-outline-variant text-body-sm text-light-on-surface-variant">
+                <tr><th class="p-gutter-sm">SKU / ตัวเลือก</th><th class="p-gutter-sm text-right">จำนวน</th><th class="p-gutter-sm text-right">ยอดรวม</th></tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant text-body-sm">
+                <tr><td class="p-gutter-sm"><div class="font-mono">MK-TRN-SND-S</div><div class="text-light-on-surface-variant">Trench Coat (Sand / S)</div></td><td class="p-gutter-sm text-right tabular-nums">18</td><td class="p-gutter-sm text-right tabular-nums font-medium">฿70,020</td></tr>
+                <tr><td class="p-gutter-sm"><div class="font-mono">MS-TRS-CHR-M</div><div class="text-light-on-surface-variant">Wide Trousers (Charcoal / M)</div></td><td class="p-gutter-sm text-right tabular-nums">24</td><td class="p-gutter-sm text-right tabular-nums font-medium">฿52,560</td></tr>
+                <tr><td class="p-gutter-sm"><div class="font-mono">MD-KNT-ESP-F</div><div class="text-light-on-surface-variant">Knit Cardigan (Espresso / F)</div></td><td class="p-gutter-sm text-right tabular-nums">14</td><td class="p-gutter-sm text-right tabular-nums font-medium">฿25,900</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="adm-panel-policy" hidden class="flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-light-on-surface">ระยะเวลารอสินค้าโดยประมาณ</span>
+            <input type="text" value="รอสินค้า 7–14 วันโดยประมาณ" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm text-body-md">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="text-label-md text-light-on-surface">เงื่อนไขการชำระเงินและยกเลิก</span>
+            <textarea rows="2" class="rounded-sm bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-gutter-sm text-body-sm">ไม่สามารถคืนเงินและเปลี่ยนแปลงหลังอัปเดตสถานะได้</textarea>
+          </label>
+          <button type="button" onclick="showToast(&#39;บันทึกข้อความเงื่อนไขพรีออเดอร์เรียบร้อย&#39;)" class="w-full py-gutter-md rounded-sm bg-light-primary text-light-on-primary text-label-lg">บันทึกการตั้งค่าเงื่อนไข</button>
+        </div>
+        </div>
+      </section>
+
+      <div id="app-toast" hidden role="status" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-40 px-gutter-lg py-gutter-sm rounded-sm bg-light-inverse-surface text-light-inverse-on-surface text-label-md whitespace-nowrap">
+        ดำเนินการเรียบร้อย
+      </div>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="เมนูหลัก" class="sticky bottom-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-sm py-gutter-xs grid grid-cols-4 gap-gutter-xs">
+      <button type="button" data-nav="storefront" onclick="goTo(&#39;storefront&#39;)" class="nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-sm text-light-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">storefront</span>
+        <span class="font-label text-label-md">หน้าร้าน</span>
+      </button>
+      <button type="button" data-nav="checkout" onclick="goTo(&#39;checkout&#39;)" class="nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-sm text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+        <span class="font-label text-label-md">ตะกร้า</span>
+      </button>
+      <button type="button" data-nav="tracking" onclick="goTo(&#39;tracking&#39;)" class="nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-sm text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">local_shipping</span>
+        <span class="font-label text-label-md">ติดตามพัสดุ</span>
+      </button>
+      <button type="button" data-nav="admin" onclick="goTo(&#39;admin&#39;)" class="nav-btn flex flex-col items-center justify-center py-gutter-xs rounded-sm text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[22px]">admin_panel_settings</span>
+        <span class="font-label text-label-md">หลังบ้าน</span>
+      </button>
+    </nav>
+
+  </div>
+
+  <script>
+    const ADMIN_EMAIL = 'orderly.international@gmail.com';
+    const TRACKING_STEPS = [
+      'รับคำสั่งซื้อ',
+      'ยืนยันชำระเงิน',
+      'ออกจากร้านค้าต่างประเทศ',
+      'ถึงโกดังในต่างประเทศ',
+      'ขนส่งระหว่างประเทศ',
+      'สินค้าถึงไทย',
+      'ตรวจสอบศุลกากร',
+      'ถึงโกดังในไทย',
+      'ถึงแอดมิน พร้อมจัดส่ง (นัดรับ)',
+      'จัดส่งสำเร็จ'
+    ];
+
+    const DEFAULT_ORDERS = [
+      {
+        id: '#OI-2612-084',
+        backupTracking: 'OI-TRK-2612-0841',
+        title: 'รอบพรีออเดอร์ KR-12B • Wool-Blend Trench Coat',
+        total: 5785,
+        shipMode: 'split',
+        pickupLocation: '',
+        paymentMethod: 'PromptPay',
+        customerEmail: 'customer@gmail.com',
+        phone: '089-412-8890',
+        address: '99/124 หมู่บ้านกลางเมือง ซอยลาดพร้าว 71 แขวงลาดพร้าว เขตลาดพร้าว กรุงเทพมหานคร 10230',
+        completedSteps: [1, 2, 3, 4, 5, 6],
+        proofImage: '',
+        createdAt: '14 ธ.ค. 69'
+      },
+      {
+        id: '#OI-2612-099',
+        backupTracking: 'OI-TRK-2612-0992',
+        title: 'รอบพร้อมส่ง • Oversized Linen Shirt (M)',
+        total: 1490,
+        shipMode: 'pickup',
+        pickupLocation: 'BTS สยาม ทางออก 4 (18:00 น.)',
+        paymentMethod: 'KBank',
+        customerEmail: 'customer@gmail.com',
+        phone: '089-412-8890',
+        address: 'นัดรับสินค้ากับแอดมิน',
+        completedSteps: [1],
+        proofImage: '',
+        createdAt: '15 ธ.ค. 69'
+      }
+    ];
+
+    let currentUserEmail = '';
+    let orders = [];
+    let activeOrderId = '';
+    let cartCount = 2;
+    let wishlistCount = 1;
+    let onlyWishlist = false;
+    let activeStatus = 'all';
+    let currentPayMethod = 'PromptPay';
+    let currentShipMode = 'split';
+
+    function loadOrders() {
+      try {
+        const raw = localStorage.getItem('orderly_orders');
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            orders = parsed;
+            activeOrderId = orders[0].id;
+            return;
+          }
+        }
+      } catch (e) {}
+      orders = JSON.parse(JSON.stringify(DEFAULT_ORDERS));
+      activeOrderId = orders[0].id;
+    }
+
+    function saveOrders() {
+      try {
+        localStorage.setItem('orderly_orders', JSON.stringify(orders));
+      } catch (e) {}
+    }
+
+    function isAdminUser() {
+      return currentUserEmail === ADMIN_EMAIL;
+    }
+
+    function getProfileStorageKey(email) {
+      return email ? ('orderly_profile_' + email) : 'orderly_customer_profile';
+    }
+
+    function getCartStorageKey(email) {
+      return email ? ('orderly_cart_' + email) : 'orderly_cart_guest';
+    }
+
+    function updateAuthUI() {
+      const drawerLabel = document.getElementById('drawer-auth-label');
+      const signedInBox = document.getElementById('auth-signed-in-box');
+      const currentEmailEl = document.getElementById('auth-current-email');
+      const summaryEmail = document.getElementById('summary-email');
+      const chkEmailBadge = document.getElementById('chk-email-badge');
+
+      if (currentUserEmail) {
+        if (drawerLabel) drawerLabel.textContent = currentUserEmail;
+        if (signedInBox) signedInBox.hidden = false;
+        if (currentEmailEl) currentEmailEl.textContent = currentUserEmail;
+        if (summaryEmail) summaryEmail.textContent = currentUserEmail;
+        if (chkEmailBadge) {
+          chkEmailBadge.textContent = 'บัญชี Google: ' + currentUserEmail;
+          chkEmailBadge.hidden = false;
+        }
+      } else {
+        if (drawerLabel) drawerLabel.textContent = 'เข้าสู่ระบบ Google';
+        if (signedInBox) signedInBox.hidden = true;
+        if (summaryEmail) summaryEmail.textContent = 'ยังไม่ได้เข้าสู่ระบบ Google';
+        if (chkEmailBadge) chkEmailBadge.hidden = true;
+      }
+    }
+
+    function restoreCustomerMemory(email) {
+      try {
+        const rawProfile = localStorage.getItem(getProfileStorageKey(email)) || localStorage.getItem('orderly_customer_profile');
+        if (rawProfile) {
+          const d = JSON.parse(rawProfile);
+          if (d.phone) {
+            document.getElementById('p-phone').value = d.phone;
+            document.getElementById('summary-phone').textContent = d.phone;
+            document.getElementById('chk-phone').textContent = d.phone;
+          }
+          if (d.address) {
+            document.getElementById('p-address').value = d.address;
+            document.getElementById('chk-address').textContent = d.zip ? (d.address + ' ' + d.zip) : d.address;
+          }
+          if (d.zip) document.getElementById('p-zip').value = d.zip;
+          if (d.line) document.getElementById('p-line').value = d.line;
+        }
+      } catch (e) {}
+
+      try {
+        const rawCart = localStorage.getItem(getCartStorageKey(email));
+        if (rawCart) {
+          const c = JSON.parse(rawCart);
+          if (typeof c.cartCount === 'number') {
+            cartCount = c.cartCount;
+            document.getElementById('cart-count-badge').textContent = cartCount;
+          }
+          if (c.shipMode) {
+            const radio = document.querySelector('input[name="ship-mode"][value="' + c.shipMode + '"]');
+            if (radio) {
+              radio.checked = true;
+              updateShip(c.shipMode, true);
+            }
+          }
+          if (typeof c.pickupLocation === 'string') {
+            document.getElementById('pickup-location-input').value = c.pickupLocation;
+          }
+        }
+      } catch (e) {}
+    }
+
+    function saveCartState() {
+      try {
+        const pickupLocation = (document.getElementById('pickup-location-input')?.value || '').trim();
+        localStorage.setItem(getCartStorageKey(currentUserEmail), JSON.stringify({
+          cartCount,
+          shipMode: currentShipMode,
+          pickupLocation
+        }));
+      } catch (e) {}
+    }
+
+    function updateAdminAccess() {
+      const allowed = isAdminUser();
+      const gate = document.getElementById('admin-gate');
+      const content = document.getElementById('admin-content');
+      const statusEl = document.getElementById('admin-gate-status');
+      if (gate && content) {
+        gate.hidden = allowed;
+        content.hidden = !allowed;
+      }
+      if (statusEl) {
+        if (!allowed && currentUserEmail) {
+          statusEl.textContent = 'บัญชี ' + currentUserEmail + ' ไม่มีสิทธิ์เข้าถึงระบบหลังบ้าน';
+          statusEl.hidden = false;
+        } else {
+          statusEl.hidden = true;
+        }
+      }
+      if (allowed) renderAdminOrders();
+    }
+
+    function loginWithGoogle(e) {
+      e.preventDefault();
+      const email = document.getElementById('auth-google-email').value.trim().toLowerCase();
+      if (!email) return;
+      currentUserEmail = email;
+      try { localStorage.setItem('orderly_user_email', email); } catch (err) {}
+      updateAuthUI();
+      restoreCustomerMemory(email);
+      updateAdminAccess();
+      renderTracking();
+      if (isAdminUser()) {
+        showToast('เข้าสู่ระบบ Google ผู้ดูแล (Admin) สำเร็จ');
+        goTo('admin');
+      } else {
+        showToast('เข้าสู่ระบบ Google สำเร็จ ซิงค์ที่อยู่และตะกร้าแล้ว');
+        goTo('storefront');
+      }
+    }
+
+    function logoutGoogle() {
+      currentUserEmail = '';
+      try { localStorage.removeItem('orderly_user_email'); } catch (e) {}
+      updateAuthUI();
+      updateAdminAccess();
+      renderTracking();
+      showToast('ออกจากระบบ Google แล้ว');
+    }
+
+    function verifyAdminGate(e) {
+      e.preventDefault();
+      const email = document.getElementById('admin-gate-email').value.trim().toLowerCase();
+      if (email !== ADMIN_EMAIL) {
+        const statusEl = document.getElementById('admin-gate-status');
+        statusEl.textContent = 'ปฏิเสธการเข้าถึง: อนุญาตเฉพาะ ' + ADMIN_EMAIL + ' เท่านั้น';
+        statusEl.hidden = false;
+        showToast('ไม่มีสิทธิ์เข้าถึงระบบหลังบ้าน');
+        return;
+      }
+      currentUserEmail = email;
+      try { localStorage.setItem('orderly_user_email', email); } catch (err) {}
+      updateAuthUI();
+      updateAdminAccess();
+      showToast('ยืนยันสิทธิ์ผู้ดูแลระบบสำเร็จ');
+    }
+
+    function logoutAdmin() {
+      logoutGoogle();
+    }
+
+    function goTo(page) {
+      if (page === 'admin') updateAdminAccess();
+      if (page === 'tracking') renderTracking();
+      document.querySelectorAll('section[data-page]').forEach(s => {
+        s.hidden = s.dataset.page !== page;
+      });
+      document.getElementById('menu-drawer').hidden = true;
+      const isStore = page === 'storefront';
+      document.getElementById('menu-toggle-btn').hidden = !isStore;
+      document.getElementById('back-btn').hidden = isStore;
+
+      const subtitles = {
+        'storefront': 'พรีออเดอร์ & พร้อมส่ง',
+        'product-detail': 'รายละเอียดสินค้าและตารางไซส์',
+        'checkout': 'ตะกร้าและชำระเงินพร้อมเพย์',
+        'tracking': 'ติดตามสถานะพัสดุ 10 ขั้นตอน',
+        'profile': 'ข้อมูลลูกค้าและที่อยู่',
+        'auth': 'เข้าสู่ระบบด้วย Google',
+        'admin': 'ระบบหลังบ้าน (Admin)'
+      };
+      document.getElementById('header-subtitle').textContent = subtitles[page] || '';
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const active = btn.dataset.nav === page;
+        btn.classList.toggle('text-light-primary', active);
+        btn.classList.toggle('text-light-on-surface-variant', !active);
+        const icon = btn.querySelector('.material-symbols-outlined');
+        icon.style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+      });
+      window.scrollTo(0, 0);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('app-toast');
+      toast.textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 2000);
+    }
+
+    function addToCart(name) {
+      cartCount++;
+      document.getElementById('cart-count-badge').textContent = cartCount;
+      saveCartState();
+      showToast('เพิ่ม "' + name + '" ลงตะกร้าแล้ว');
+    }
+
+    function toggleWishlist(btn) {
+      const pressed = btn.getAttribute('aria-pressed') === 'true';
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (pressed) {
+        btn.setAttribute('aria-pressed', 'false');
+        btn.classList.remove('text-light-primary');
+        btn.classList.add('text-light-on-surface-variant');
+        icon.style.fontVariationSettings = "'FILL' 0";
+        wishlistCount = Math.max(0, wishlistCount - 1);
+      } else {
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.add('text-light-primary');
+        btn.classList.remove('text-light-on-surface-variant');
+        icon.style.fontVariationSettings = "'FILL' 1";
+        wishlistCount++;
+      }
+      document.getElementById('wishlist-count-badge').textContent = wishlistCount;
+      applyFilters();
+    }
+
+    function enterStore() {
+      document.getElementById('splash-screen').hidden = true;
+      document.getElementById('app-shell').hidden = false;
+      goTo('storefront');
+    }
+
+    function setAngle(btn, src) {
+      document.getElementById('main-product-img').src = src;
+      document.querySelectorAll('.angle-btn').forEach(b => {
+        b.classList.remove('border-2', 'border-light-primary');
+        b.classList.add('border', 'border-light-outline-variant', 'opacity-85');
+      });
+      btn.classList.remove('border', 'border-light-outline-variant', 'opacity-85');
+      btn.classList.add('border-2', 'border-light-primary');
+    }
+
+    function pickColor(btn, label) {
+      document.getElementById('selected-color').textContent = label;
+      btn.parentElement.querySelectorAll('button').forEach(b => b.classList.remove('ring-2', 'ring-light-primary', 'ring-offset-2'));
+      btn.classList.add('ring-2', 'ring-light-primary', 'ring-offset-2');
+    }
+
+    function pickSize(btn, size) {
+      document.getElementById('selected-size').textContent = size;
+      document.querySelectorAll('.size-opt').forEach(b => {
+        b.classList.remove('bg-light-primary', 'text-light-on-primary');
+        b.classList.add('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      });
+      btn.classList.remove('bg-light-surface-container-low', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+      btn.classList.add('bg-light-primary', 'text-light-on-primary');
+    }
+
+    function switchPayTab(mode) {
+      currentPayMethod = mode === 'qr' ? 'PromptPay' : 'KBank';
+      const qrTab = document.getElementById('pay-tab-qr');
+      const bankTab = document.getElementById('pay-tab-bank');
+      const qrPanel = document.getElementById('pay-panel-qr');
+      const bankPanel = document.getElementById('pay-panel-bank');
+      if (mode === 'qr') {
+        qrPanel.hidden = false; bankPanel.hidden = true;
+        qrTab.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-label-md';
+        bankTab.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant text-label-md';
+      } else {
+        qrPanel.hidden = true; bankPanel.hidden = false;
+        bankTab.className = 'py-gutter-sm px-gutter-md rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-label-md';
+        qrTab.className = 'py-gutter-sm px-gutter-md rounded-sm text-light-on-surface-variant text-label-md';
+      }
+    }
+
+    function handleSlipSelect(input) {
+      if (input.files && input.files[0]) {
+        document.getElementById('slip-label').textContent = 'แนบแล้ว: ' + input.files[0].name;
+      }
+    }
+
+    function updateShip(mode, skipSave) {
+      currentShipMode = mode;
+      const total = mode === 'split' ? 5785 : 5740;
+      document.getElementById('chk-total').textContent = 'ยอดชำระสุทธิ ฿' + total.toLocaleString('en-US') + '.00';
+      document.getElementById('pickup-location-wrap').hidden = mode !== 'pickup';
+      document.querySelectorAll('.ship-opt').forEach(l => {
+        const r = l.querySelector('input[type="radio"]');
+        l.classList.toggle('border-light-primary', r.checked);
+        l.classList.toggle('border-light-outline-variant', !r.checked);
+      });
+      if (!skipSave) saveCartState();
+    }
+
+    function submitOrder() {
+      const pickupLocation = (document.getElementById('pickup-location-input').value || '').trim();
+      if (currentShipMode === 'pickup' && !pickupLocation) {
+        showToast('กรุณาระบุสถานที่ที่ลูกค้าสะดวกไปรับ');
+        document.getElementById('pickup-location-input').focus();
+        return;
+      }
+      const randNum = Math.floor(100 + Math.random() * 900);
+      const trkSuffix = Math.floor(1000 + Math.random() * 9000);
+      const newOrder = {
+        id: '#OI-2612-' + randNum,
+        backupTracking: 'OI-TRK-2612-' + trkSuffix,
+        title: 'รอบพรีออเดอร์ KR-12B • ' + cartCount + ' ชิ้น',
+        total: currentShipMode === 'split' ? 5785 : 5740,
+        shipMode: currentShipMode,
+        pickupLocation,
+        paymentMethod: currentPayMethod,
+        customerEmail: currentUserEmail || 'guest',
+        phone: document.getElementById('chk-phone').textContent,
+        address: currentShipMode === 'pickup' ? ('นัดรับ: ' + pickupLocation) : document.getElementById('chk-address').textContent,
+        completedSteps: [1],
+        proofImage: '',
+        createdAt: 'วันนี้'
+      };
+      orders.unshift(newOrder);
+      activeOrderId = newOrder.id;
+      saveOrders();
+      showToast('สั่งซื้อสำเร็จ! เลขติดตามสำรอง: ' + newOrder.backupTracking);
+      goTo('tracking');
+    }
+
+    function getActiveOrder() {
+      return orders.find(o => o.id === activeOrderId) || orders[0];
+    }
+
+    function getOrderStatusLabel(order) {
+      const maxStep = order.completedSteps && order.completedSteps.length ? Math.max(...order.completedSteps) : 1;
+      return TRACKING_STEPS[maxStep - 1] || TRACKING_STEPS[0];
+    }
+
+    function renderTracking() {
+      const order = getActiveOrder();
+      if (!order) return;
+      const isOwner = isAdminUser();
+      document.getElementById('trk-order-id').textContent = order.id;
+      document.getElementById('trk-order-title').textContent = order.title;
+      document.getElementById('trk-backup-code').textContent = order.backupTracking;
+      document.getElementById('trk-status-badge').textContent = getOrderStatusLabel(order);
+
+      const shipSummaryEl = document.getElementById('trk-ship-summary');
+      if (order.shipMode === 'pickup') {
+        shipSummaryEl.textContent = 'นัดรับกับแอดมิน: ' + (order.pickupLocation || '-');
+      } else if (order.shipMode === 'combined') {
+        shipSummaryEl.textContent = 'รอส่งพร้อมรอบพรีออเดอร์ทีเดียว';
+      } else {
+        shipSummaryEl.textContent = 'ส่งของพร้อมส่งออกมาก่อน (+฿45)';
+      }
+
+      document.getElementById('trk-owner-mode-badge').hidden = !isOwner;
+      document.getElementById('trk-owner-proof-upload').hidden = !isOwner;
+
+      const listEl = document.getElementById('trk-steps-list');
+      listEl.innerHTML = TRACKING_STEPS.map((label, idx) => {
+        const stepNum = idx + 1;
+        const done = (order.completedSteps || []).includes(stepNum);
+        const boxClass = done
+          ? 'bg-success text-on-success border-success'
+          : 'bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant';
+        const textClass = done ? 'text-light-on-surface font-medium' : 'text-light-on-surface-variant';
+        if (isOwner) {
+          return '<li class="flex items-center justify-between gap-gutter-sm p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">'
+            + '<label class="flex items-center gap-gutter-sm cursor-pointer flex-1">'
+            + '<input type="checkbox" ' + (done ? 'checked' : '') + ' onchange="toggleTrackingStep(' + stepNum + ', this.checked)" class="rounded-xs border-light-outline text-light-primary">'
+            + '<span class="text-body-md ' + textClass + '">' + stepNum + '. ' + label + '</span>'
+            + '</label>'
+            + '<span class="text-label-md ' + (done ? 'text-success' : 'text-light-on-surface-variant') + '">' + (done ? 'เสร็จแล้ว' : 'รอดำเนินการ') + '</span>'
+            + '</li>';
+        }
+        return '<li class="flex items-center gap-gutter-sm p-gutter-sm rounded-sm bg-light-surface-container-low border border-light-outline-variant">'
+          + '<span class="w-6 h-6 rounded-full border flex items-center justify-center text-label-md shrink-0 ' + boxClass + '">' + (done ? '✓' : stepNum) + '</span>'
+          + '<span class="text-body-md ' + textClass + '">' + stepNum + '. ' + label + '</span>'
+          + '</li>';
+      }).join('');
+
+      const proofImg = document.getElementById('trk-proof-preview');
+      const proofStatus = document.getElementById('trk-proof-status');
+      if (order.proofImage) {
+        proofImg.src = order.proofImage;
+        proofImg.hidden = false;
+        proofStatus.textContent = 'อัปโหลดหลักฐานแล้ว';
+      } else {
+        proofImg.hidden = true;
+        proofStatus.textContent = 'ยังไม่มีรูปหลักฐาน';
+      }
+
+      const historyEl = document.getElementById('trk-orders-history');
+      historyEl.innerHTML = orders.map(o => {
+        const active = o.id === order.id;
+        return '<article class="rounded bg-light-surface-container-lowest border ' + (active ? 'border-light-primary' : 'border-light-outline-variant') + ' p-gutter-md flex flex-col gap-gutter-xs">'
+          + '<div class="flex items-center justify-between gap-gutter-sm">'
+          + '<span class="font-mono text-mono-md text-light-on-surface">' + o.id + '</span>'
+          + '<span class="px-gutter-sm py-gutter-xs rounded-xs bg-warning-container text-on-warning-container text-label-md">' + getOrderStatusLabel(o) + '</span>'
+          + '</div>'
+          + '<div class="font-mono text-body-sm text-light-primary">เลขติดตามสำรอง: ' + o.backupTracking + '</div>'
+          + '<div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">'
+          + '<span class="font-label text-label-lg tabular-nums">฿' + o.total.toLocaleString('en-US') + '</span>'
+          + '<button type="button" onclick="selectOrderForTracking(\'' + o.id + '\')" class="px-gutter-md py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant text-label-md hover:border-light-primary">ดูสถานะ 10 ขั้นตอน</button>'
+          + '</div>'
+          + '</article>';
+      }).join('');
+    }
+
+    function selectOrderForTracking(orderId) {
+      activeOrderId = orderId;
+      renderTracking();
+      window.scrollTo(0, 0);
+    }
+
+    function toggleTrackingStep(stepNum, checked) {
+      if (!isAdminUser()) return;
+      const order = getActiveOrder();
+      if (!order) return;
+      const set = new Set(order.completedSteps || []);
+      if (checked) set.add(stepNum);
+      else set.delete(stepNum);
+      order.completedSteps = Array.from(set).sort((a, b) => a - b);
+      saveOrders();
+      renderTracking();
+      renderAdminOrders();
+      showToast('อัปเดตขั้นตอนที่ ' + stepNum + ' แล้ว');
+    }
+
+    function handleProofUpload(input) {
+      if (!isAdminUser() || !input.files || !input.files[0]) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        const order = getActiveOrder();
+        if (!order) return;
+        order.proofImage = ev.target.result;
+        saveOrders();
+        renderTracking();
+        renderAdminOrders();
+        showToast('อัปโหลดรูปหลักฐานการจัดส่งแล้ว');
+      };
+      reader.readAsDataURL(input.files[0]);
+    }
+
+    function copyBackupTracking() {
+      const code = document.getElementById('trk-backup-code').textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).catch(() => {});
+      }
+      showToast('คัดลอกเลขติดตามสำรอง ' + code + ' แล้ว');
+    }
+
+    function renderAdminOrders() {
+      const listEl = document.getElementById('adm-orders-list');
+      const countEl = document.getElementById('adm-orders-count');
+      if (!listEl) return;
+      if (countEl) countEl.textContent = orders.length + ' รายการ';
+      listEl.innerHTML = orders.map(o => {
+        const statusText = getOrderStatusLabel(o);
+        const shipDetail = o.shipMode === 'pickup' ? ('นัดรับ: ' + (o.pickupLocation || '-')) : o.address;
+        return '<article class="rounded bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">'
+          + '<div class="flex items-center justify-between gap-gutter-sm">'
+          + '<div class="flex flex-col">'
+          + '<span class="font-mono text-mono-md text-light-on-surface">' + o.id + '</span>'
+          + '<span class="font-mono text-body-sm text-light-primary">สำรอง: ' + o.backupTracking + '</span>'
+          + '</div>'
+          + '<span class="px-gutter-sm py-gutter-xs rounded-xs bg-warning-container text-on-warning-container text-label-md">' + statusText + '</span>'
+          + '</div>'
+          + '<p class="font-body text-body-sm text-light-on-surface-variant">' + (o.customerEmail || 'guest') + ' • ' + o.phone + ' • ฿' + o.total.toLocaleString('en-US') + ' (' + o.paymentMethod + ')</p>'
+          + '<p class="font-body text-body-sm text-light-on-surface-variant text-pretty">' + shipDetail + '</p>'
+          + '<div class="flex items-center justify-between gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">'
+          + '<button type="button" onclick="openAdminOrderTracking(\'' + o.id + '\')" class="px-gutter-sm py-gutter-xs rounded-sm bg-light-primary text-light-on-primary text-label-md">อัปเดต 10 ขั้นตอน / แนบหลักฐาน</button>'
+          + '<button type="button" onclick="approveOrderSlip(\'' + o.id + '\')" class="px-gutter-sm py-gutter-xs rounded-sm bg-success text-on-success text-label-md">อนุมัติสลิป</button>'
+          + '</div>'
+          + '</article>';
+      }).join('');
+    }
+
+    function openAdminOrderTracking(orderId) {
+      activeOrderId = orderId;
+      goTo('tracking');
+    }
+
+    function approveOrderSlip(orderId) {
+      const order = orders.find(o => o.id === orderId);
+      if (!order) return;
+      const set = new Set(order.completedSteps || []);
+      set.add(1);
+      set.add(2);
+      order.completedSteps = Array.from(set).sort((a, b) => a - b);
+      saveOrders();
+      renderAdminOrders();
+      showToast('ยืนยันสลิป ' + orderId + ' แล้ว');
+    }
+
+    function switchAdminTab(key) {
+      ['orders', 'sku', 'policy'].forEach(k => {
+        const tab = document.getElementById('adm-tab-' + k);
+        const panel = document.getElementById('adm-panel-' + k);
+        const active = k === key;
+        panel.hidden = !active;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.className = active
+          ? 'py-gutter-sm px-gutter-xs rounded-sm bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant text-label-md'
+          : 'py-gutter-sm px-gutter-xs rounded-sm text-light-on-surface-variant text-label-md';
+      });
+    }
+
+    function saveAppProfile(e) {
+      e.preventDefault();
+      const phone = document.getElementById('p-phone').value.trim();
+      const address = document.getElementById('p-address').value.trim();
+      const zip = document.getElementById('p-zip').value.trim();
+      const line = document.getElementById('p-line').value.trim();
+      document.getElementById('summary-phone').textContent = phone;
+      document.getElementById('chk-phone').textContent = phone;
+      document.getElementById('chk-address').textContent = zip ? (address + ' ' + zip) : address;
+      const payload = JSON.stringify({ phone, address, zip, line });
+      try {
+        localStorage.setItem('orderly_customer_profile', payload);
+        if (currentUserEmail) {
+          localStorage.setItem(getProfileStorageKey(currentUserEmail), payload);
+        }
+      } catch (err) {}
+      showToast('บันทึกข้อมูลและที่อยู่เรียบร้อยแล้ว');
+    }
+
+    (function initApp() {
+      try {
+        currentUserEmail = (localStorage.getItem('orderly_user_email') || '').trim().toLowerCase();
+      } catch (e) {}
+      loadOrders();
+      updateAuthUI();
+      restoreCustomerMemory(currentUserEmail);
+      renderTracking();
+      try {
+        if (window.self === window.top) {
+          document.getElementById('splash-screen').hidden = false;
+          document.getElementById('app-shell').hidden = true;
+          setTimeout(enterStore, 1200);
+        }
+      } catch (e) {}
+    })();
+
+    function applyFilters() {
+      const q = document.getElementById('search-input').value.trim().toLowerCase();
+      const cat = document.getElementById('category-filter').value;
+      const brand = document.getElementById('brand-filter').value;
+      const price = document.getElementById('price-filter').value;
+      document.querySelectorAll('.product-card').forEach(card => {
+        const matchStatus = activeStatus === 'all' || card.dataset.status === activeStatus;
+        const matchCat = cat === 'all' || card.dataset.category === cat;
+        const matchBrand = brand === 'all' || card.dataset.brand === brand;
+        const p = Number(card.dataset.price);
+        const matchPrice = price === 'all' || (price === 'under2000' ? p < 2000 : p >= 2000);
+        const matchQuery = !q || card.dataset.name.toLowerCase().includes(q) || card.dataset.brand.toLowerCase().includes(q);
+        const isFav = card.querySelector('.wishlist-btn').getAttribute('aria-pressed') === 'true';
+        const matchWish = !onlyWishlist || isFav;
+        card.hidden = !(matchStatus && matchCat && matchBrand && matchPrice && matchQuery && matchWish);
+      });
+    }
+
+    document.getElementById('menu-toggle-btn').addEventListener('click', () => {
+      const d = document.getElementById('menu-drawer');
+      d.hidden = !d.hidden;
+    });
+    document.getElementById('menu-close-btn').addEventListener('click', () => {
+      document.getElementById('menu-drawer').hidden = true;
+    });
+    document.getElementById('wishlist-filter-btn').addEventListener('click', () => {
+      onlyWishlist = !onlyWishlist;
+      goTo('storefront');
+      applyFilters();
+      showToast(onlyWishlist ? 'แสดงเฉพาะรายการโปรด' : 'แสดงสินค้าทั้งหมด');
+    });
+    document.querySelectorAll('.status-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeStatus = tab.dataset.statusFilter;
+        document.querySelectorAll('.status-tab').forEach(t => {
+          t.classList.remove('bg-light-primary', 'text-light-on-primary');
+          t.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        });
+        tab.classList.add('bg-light-primary', 'text-light-on-primary');
+        tab.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        applyFilters();
+      });
+    });
+    ['search-input', 'category-filter', 'brand-filter', 'price-filter'].forEach(id => {
+      document.getElementById(id).addEventListener('input', applyFilters);
+      document.getElementById(id).addEventListener('change', applyFilters);
+    });
+  </script>
+
+
+</body></html>
